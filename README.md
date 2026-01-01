@@ -1,0 +1,1 @@
+Built a Python prototype for an FX trading API, integrating live exchange-rate data and implementing simple automated trading rules. Focused on clean, modular code, input validation, and clear documentation, delivering a working MVP under time pressure.
